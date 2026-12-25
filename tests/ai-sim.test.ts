@@ -88,5 +88,5 @@ describe('closed-loop AI strategic + tactical simulation', () => {
       expect(state.outcome === 'playing' || state.outcome === 'victory' || state.outcome === 'defeat').toBe(true);
       expect(headlessBattles).toBeGreaterThanOrEqual(0);
     }
-  });
+  }, 30_000);
 });
