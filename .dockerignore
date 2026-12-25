@@ -1,0 +1,7 @@
+node_modules
+dist
+data
+state
+docs/screenshots
+.git
+*.log

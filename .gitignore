@@ -1,0 +1,18 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+
+# Runtime databases, pid/log files, generated QA reports and local screenshots/logs.
+data/
+state/
+.dsh/
+*.log
+
+# Local secrets (example template stays tracked).
+.env
+.env.*
+!.env.example
+*.local
+data/*.sqlite*
+data/*.db*

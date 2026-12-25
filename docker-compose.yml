@@ -1,0 +1,22 @@
+services:
+  fenyan:
+    build: .
+    image: fenyan-jiuzhou:1.0.0
+    container_name: fenyan-jiuzhou
+    restart: unless-stopped
+    ports:
+      - "8787:8787"
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: "8787"
+      DATA_DIR: /data
+    volumes:
+      - fenyan-data:/data
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8787/api/health"]
+      interval: 30s
+      timeout: 4s
+      retries: 3
+volumes:
+  fenyan-data:
